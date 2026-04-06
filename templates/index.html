@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Loan Prediction</title>
+
+</head>
+
+<body>
+
+<h2>Loan Prediction System</h2>
+
+<form action="/predict" method="post">
+
+Gender (Male=1 Female=0)
+
+<input type="text" name="Gender">
+
+<br><br>
+
+Married (Yes=1 No=0)
+
+<input type="text" name="Married">
+
+<br><br>
+
+Dependents
+
+<input type="text" name="Dependents">
+
+<br><br>
+
+Education (Graduate=1 Not=0)
+
+<input type="text" name="Education">
+
+<br><br>
+
+Self Employed (Yes=1 No=0)
+
+<input type="text" name="Self_Employed">
+
+<br><br>
+
+Applicant Income
+
+<input type="text" name="ApplicantIncome">
+
+<br><br>
+
+Loan Amount
+
+<input type="text" name="LoanAmount">
+
+<br><br>
+
+Loan Amount Term
+
+<input type="text" name="Loan_Amount_Term">
+
+<br><br>
+
+Credit History
+
+<input type="text" name="Credit_History">
+
+<br><br>
+
+Property Area (Urban=2 Semi=1 Rural=0)
+
+<input type="text" name="Property_Area">
+
+<br><br>
+
+<button type="submit">
+
+Predict
+
+</button>
+
+</form>
+
+<h3>
+
+{{prediction_text}}
+
+</h3>
+
+</body>
+
+</html>
